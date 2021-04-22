@@ -1,0 +1,9 @@
+# WordPress情報
+- サイトのタイトル
+    - wordpress_tutorial
+- ユーザー名
+    - EeeeG
+- パスワード
+    - EeeeG-210422
+- メールアドレス
+    - taichi.kobayashi@eeeeg.tokyo
